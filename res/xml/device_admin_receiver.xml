@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Required Android resource describing which device-admin policies this
+    app intends to use. Referenced from AndroidManifest.xml via the
+    AdminReceiver's meta-data tag. Place this file at:
+        res/xml/device_admin_receiver.xml
+-->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <limit-password />
+        <watch-login />
+        <force-lock />
+        <wipe-data />
+        <expire-password />
+        <encrypted-storage />
+        <disable-camera />
+    </uses-policies>
+</device-admin>
